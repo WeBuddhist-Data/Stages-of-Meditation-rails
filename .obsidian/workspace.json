@@ -194,8 +194,21 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "15014ceefa497d3c",
+  "active": "309957423832e8fe",
   "lastOpenFiles": [
+    "1-SOURCES/Commentaries/སྒོམ་རིམ་ཐ་མའི་འགྲེལ་པ་བོད་02.md",
+    "1-SOURCES/Text/སྒོམ་རིམ་བར་པ་བོད་02.md",
+    "1-SOURCES/Text/སྒོམ་རིམ་ཐ་མ་བོད་02.md",
+    "1-SOURCES/Text/སྒོམ་རིམ་དང་པོ་བོད་02.md",
+    "1-SOURCES/Commentaries/སེར་སྨད་སློབ་དཔོན་དང་པོའི་ཕར་ཕྱིན་གཉིས་པའི་དྲི་བ་དྲི་ལན།.odt",
+    "1-SOURCES/Commentaries/སྒོམ་རིམ་བར་པའི་འགྲེལ་པ་བོད་02.md",
+    "1-SOURCES/Commentaries/སྒོམ་རིམ་བར་པ་བོད་02.md",
+    "1-SOURCES/Commentaries/སྒོམ་རིམ་དང་པོའི་འགྲེལ་པ་བོད་02.md",
+    "1-SOURCES/Commentaries/སྒོམ་རིམ་དང་པོ་བོད་02.md",
+    "1-SOURCES/Commentaries/སྒོམ་རིམ་ཐ་མ་བོད་02.md",
+    "1-SOURCES/Commentaries/སྒོམ་རིམ་དང་པོ།/སྒོམ་རིམ_དང་པོའི་འགྲེལ་པ_བོད_02.md",
+    "1-SOURCES/Commentaries/སྒོམ་རིམ་ཐ་མ།/སྒོམ་རིམ_ཐ་མའི་འགྲེལ་པ_བོད_02.md",
+    "1-SOURCES/Text/སྒོམ་རིམ་ཐ་མ།/སྒོམ་རིམ_ཐ་མ_བོད_02.md",
     "gemini-scribe/Scheduled-Tasks/Runs",
     "gemini-scribe/Skills",
     "gemini-scribe/Background-Tasks",
@@ -205,8 +218,6 @@
     "0-INBOX/raw-data/Root/LM009929 བསྒོམ་པའི་རིམ་པ།.doc",
     "0-INBOX/raw-data/Root/LM009580 བསྒོམ་པའི་རིམ་པ། དང་པོ།.doc",
     "0-INBOX/raw-data/Commentaries/ཧྥ་རན་སིའི་ཡིག",
-    "0-INBOX/raw-data/Commentaries/ལེགས་སྦྱར་ཡིག/kamalazIla-bhAvanAkrama (GRETIL).txt",
-    "0-INBOX/raw-data/Commentaries/ལེགས་སྦྱར་ཡིག",
     "README.md",
     "gemini-scribe/Prompts/example-expert.md",
     "CLAUDE.md",
@@ -220,17 +231,6 @@
     "4-SYSTEM/Skills/section-summary-raw/SKILL.md",
     "4-SYSTEM/Skills/root-text-frontmatter/SKILL.md",
     "4-SYSTEM/Skills/reference-frontmatter/SKILL.md",
-    "4-SYSTEM/Skills/property-creator/SKILL.md",
-    "4-SYSTEM/Skills/json-to-source-text/SKILL.md",
-    "4-SYSTEM/Skills/local-wiki-article/SKILL.md",
-    "4-SYSTEM/Skills/json-to-commentary/SKILL.md",
-    "4-SYSTEM/Skills/glossary-select/SKILL.md",
-    "4-SYSTEM/Skills/interlinear-gloss/SKILL.md",
-    "4-SYSTEM/Skills/glossary-combine/SKILL.md",
-    "4-SYSTEM/Skills/glossary-extract-raw/SKILL.md",
-    "4-SYSTEM/Skills/format-commentary/SKILL.md",
-    "4-SYSTEM/Skills/format-root-text/SKILL.md",
-    "4-SYSTEM/Skills/epub-to-markdown/SKILL.md",
-    "4-SYSTEM/Skills/create-skill/SKILL.md"
+    "4-SYSTEM/Skills/property-creator/SKILL.md"
   ]
 }
