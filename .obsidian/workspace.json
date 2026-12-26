@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Commentaries/སྒོམ་རིམ་ཐ་མའི་འགྲེལ་པ་ལྷའི་རྔ་སྒྲ།.md",
+                "file": "1-SOURCES/Text/སྒོམ་རིམ་ཐ་མ།.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "སྒོམ་རིམ་ཐ་མའི་འགྲེལ་པ་ལྷའི་རྔ་སྒྲ།"
+              "title": "སྒོམ་རིམ་ཐ་མ།"
             }
           }
         ]
@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 321.5491065979004
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -196,15 +196,22 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "obsidian-git:Open Git source control": false
+      "obsidian-git:Open Git source control": false,
+      "gemini-scribe:Gemini Scribe: Agent Mode": false,
+      "footnote-list:Open footnote list": false
     }
   },
   "active": "309957423832e8fe",
   "lastOpenFiles": [
+    "0-INBOX/raw-data/Commentaries/འགྲེལ་བ།/ཐར་རྒྱན་དང སྒོམ་རིམ དོན་བདུན་མ བཟང་སྤྱོད་འགྲེལ་བ།_རིས་མེད་དཔེ་.pdf",
+    "1-SOURCES/Text/སྒོམ་རིམ་ཐ་མ།.md",
+    "1-SOURCES/Commentaries/སྒོམ་རིམ་ཐ་མའི་འགྲེལ་པ་ལྷའི་རྔ་སྒྲ།.md",
+    "gemini-scribe/Scheduled-Tasks/Runs",
+    "gemini-scribe/Skills",
+    "gemini-scribe/Background-Tasks",
+    "gemini-scribe/Agent-Sessions",
     "1-SOURCES/Commentaries/སྒོམ་རིམ་བར་པའི་འགྲེལ་པ་གནད་ཀྱི་ཟླ་ཟེར།.md",
     "1-SOURCES/Commentaries/སྒོམ་རིམ་དང་པོའི་འགྲེལ་པ་ཞི་ལྷག་གསལ་བར་བྱེད་པའི་རྒྱན།.md",
-    "1-SOURCES/Commentaries/སྒོམ་རིམ་ཐ་མའི་འགྲེལ་པ་ལྷའི་རྔ་སྒྲ།.md",
-    "1-SOURCES/Text/སྒོམ་རིམ་ཐ་མ།.md",
     "1-SOURCES/Text/སྒོམ་རིམ་དང་པོ།.md",
     "1-SOURCES/Text/སྒོམ་རིམ་བར་པ།.md",
     "1-SOURCES/Commentaries/སེར་སྨད་སློབ་དཔོན་དང་པོའི་ཕར་ཕྱིན་གཉིས་པའི་དྲི་བ་དྲི་ལན།.odt",
@@ -214,10 +221,6 @@
     "1-SOURCES/Commentaries/སྒོམ་རིམ་དང་པོ།/སྒོམ་རིམ_དང་པོའི་འགྲེལ་པ_བོད_02.md",
     "1-SOURCES/Commentaries/སྒོམ་རིམ་ཐ་མ།/སྒོམ་རིམ_ཐ་མའི་འགྲེལ་པ_བོད_02.md",
     "1-SOURCES/Text/སྒོམ་རིམ་ཐ་མ།/སྒོམ་རིམ_ཐ་མ_བོད_02.md",
-    "gemini-scribe/Scheduled-Tasks/Runs",
-    "gemini-scribe/Skills",
-    "gemini-scribe/Background-Tasks",
-    "gemini-scribe/Agent-Sessions",
     "0-INBOX/raw-data/Root/LM009979 བསྒོམ་པའི་རིམ་པ། ---------3docx.doc",
     "0-INBOX/raw-data/Root/LM009978 བསྒོམ་པའི་རིམ་པ། ---------2docx.doc",
     "0-INBOX/raw-data/Root/LM009929 བསྒོམ་པའི་རིམ་པ།.doc",
@@ -235,7 +238,6 @@
     "4-SYSTEM/Skills/section-summary-combined/SKILL.md",
     "4-SYSTEM/Skills/section-summary-raw/SKILL.md",
     "4-SYSTEM/Skills/root-text-frontmatter/SKILL.md",
-    "4-SYSTEM/Skills/reference-frontmatter/SKILL.md",
-    "4-SYSTEM/Skills/property-creator/SKILL.md"
+    "4-SYSTEM/Skills/reference-frontmatter/SKILL.md"
   ]
 }
