@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Text/སྒོམ་རིམ་ཐ་མ།.md",
+                "file": "1-SOURCES/Text/སྒོམ་རིམ་བར་པ།.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "སྒོམ་རིམ་ཐ་མ།"
+              "title": "སྒོམ་རིམ་བར་པ།"
             }
           }
         ]
@@ -201,31 +201,34 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "309957423832e8fe",
+  "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
-    "0-INBOX/raw-data/Commentaries/འགྲེལ་བ།/ཐར་རྒྱན་དང སྒོམ་རིམ དོན་བདུན་མ བཟང་སྤྱོད་འགྲེལ་བ།_རིས་མེད་དཔེ་.pdf",
+    "0-INBOX/temp/TOC-gomrim/sedllk0Mk",
+    "0-INBOX/temp/TOC-gomrim/t3.txt",
+    "0-INBOX/temp/TOC-gomrim/get.pl",
+    "0-INBOX/temp/TOC-gomrim/n3.txt",
+    "0-INBOX/temp/TOC-gomrim/n2.txt",
+    "0-INBOX/temp/TOC-gomrim/n1.txt",
+    "0-INBOX/temp/TOC-gomrim/ctx.pl",
+    "0-INBOX/temp/TOC-gomrim/m3.txt",
+    "0-INBOX/temp/TOC-gomrim/m2.txt",
+    "0-INBOX/temp/TOC-gomrim/m1.txt",
+    "0-INBOX/temp/TOC-gomrim/ext.pl",
+    "0-INBOX/temp/TOC-gomrim/c3.md",
+    "0-INBOX/temp/TOC-gomrim/c2.md",
+    "0-INBOX/temp/TOC-gomrim/c1.md",
+    "1-SOURCES/Text/སྒོམ་རིམ་དང་པོ།.md",
     "1-SOURCES/Text/སྒོམ་རིམ་ཐ་མ།.md",
     "1-SOURCES/Commentaries/སྒོམ་རིམ་ཐ་མའི་འགྲེལ་པ་ལྷའི་རྔ་སྒྲ།.md",
-    "gemini-scribe/Scheduled-Tasks/Runs",
-    "gemini-scribe/Skills",
-    "gemini-scribe/Background-Tasks",
-    "gemini-scribe/Agent-Sessions",
     "1-SOURCES/Commentaries/སྒོམ་རིམ་བར་པའི་འགྲེལ་པ་གནད་ཀྱི་ཟླ་ཟེར།.md",
     "1-SOURCES/Commentaries/སྒོམ་རིམ་དང་པོའི་འགྲེལ་པ་ཞི་ལྷག་གསལ་བར་བྱེད་པའི་རྒྱན།.md",
-    "1-SOURCES/Text/སྒོམ་རིམ་དང་པོ།.md",
     "1-SOURCES/Text/སྒོམ་རིམ་བར་པ།.md",
-    "1-SOURCES/Commentaries/སེར་སྨད་སློབ་དཔོན་དང་པོའི་ཕར་ཕྱིན་གཉིས་པའི་དྲི་བ་དྲི་ལན།.odt",
     "1-SOURCES/Commentaries/སྒོམ་རིམ་བར་པ་བོད་02.md",
     "1-SOURCES/Commentaries/སྒོམ་རིམ་དང་པོ་བོད་02.md",
     "1-SOURCES/Commentaries/སྒོམ་རིམ་ཐ་མ་བོད་02.md",
     "1-SOURCES/Commentaries/སྒོམ་རིམ་དང་པོ།/སྒོམ་རིམ_དང་པོའི་འགྲེལ་པ_བོད_02.md",
     "1-SOURCES/Commentaries/སྒོམ་རིམ་ཐ་མ།/སྒོམ་རིམ_ཐ་མའི་འགྲེལ་པ_བོད_02.md",
     "1-SOURCES/Text/སྒོམ་རིམ་ཐ་མ།/སྒོམ་རིམ_ཐ་མ_བོད_02.md",
-    "0-INBOX/raw-data/Root/LM009979 བསྒོམ་པའི་རིམ་པ། ---------3docx.doc",
-    "0-INBOX/raw-data/Root/LM009978 བསྒོམ་པའི་རིམ་པ། ---------2docx.doc",
-    "0-INBOX/raw-data/Root/LM009929 བསྒོམ་པའི་རིམ་པ།.doc",
-    "0-INBOX/raw-data/Root/LM009580 བསྒོམ་པའི་རིམ་པ། དང་པོ།.doc",
-    "0-INBOX/raw-data/Commentaries/ཧྥ་རན་སིའི་ཡིག",
     "README.md",
     "gemini-scribe/Prompts/example-expert.md",
     "CLAUDE.md",
@@ -235,9 +238,6 @@
     "4-SYSTEM/Skills/translation-frontmatter/SKILL.md",
     "4-SYSTEM/Skills/source-property-extractor/SKILL.md",
     "4-SYSTEM/Skills/structural-outline-ingest/SKILL.md",
-    "4-SYSTEM/Skills/section-summary-combined/SKILL.md",
-    "4-SYSTEM/Skills/section-summary-raw/SKILL.md",
-    "4-SYSTEM/Skills/root-text-frontmatter/SKILL.md",
-    "4-SYSTEM/Skills/reference-frontmatter/SKILL.md"
+    "4-SYSTEM/Skills/section-summary-combined/SKILL.md"
   ]
 }
