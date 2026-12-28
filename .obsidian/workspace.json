@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0-INBOX/སྒོམ་རིམ་ཐ་མའི་འགྲེལ་པ་ལྷའི་རྔ་སྒྲ།/སྒོམ་རིམ་ཐ་མའི་འགྲེལ་པ་ལྷའི་རྔ་སྒྲ།-transcluded.md",
+                "file": "0-INBOX/སྒོམ་རིམ་དང་པོའི་འགྲེལ་པ་ཞི་ལྷག་གསལ་བར་བྱེད་པའི་རྒྱན།/སྒོམ་རིམ་དང་པོའི་འགྲེལ་པ་ཞི་ལྷག་གསལ་བར་བྱེད་པའི་རྒྱན།-transcluded.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "སྒོམ་རིམ་ཐ་མའི་འགྲེལ་པ་ལྷའི་རྔ་སྒྲ།-transcluded"
+              "title": "སྒོམ་རིམ་དང་པོའི་འགྲེལ་པ་ཞི་ལྷག་གསལ་བར་བྱེད་པའི་རྒྱན།-transcluded"
             }
           }
         ]
@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 321.5491065979004
+    "width": 430.5378761291504
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -161,13 +161,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "README.md",
+                "file": "0-INBOX/སྒོམ་རིམ་དང་པོའི་འགྲེལ་པ་ཞི་ལྷག་གསལ་བར་བྱེད་པའི་རྒྱན།/སྒོམ་རིམ་དང་པོའི་འགྲེལ་པ་ཞི་ལྷག་གསལ་བར་བྱེད་པའི་རྒྱན།-transcluded.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of README"
+              "title": "Outline"
             }
           },
           {
@@ -179,9 +179,29 @@
               "icon": "git-pull-request",
               "title": "Source Control"
             }
+          },
+          {
+            "id": "1750ed70b65b1a94",
+            "type": "leaf",
+            "state": {
+              "type": "footnote-list",
+              "state": {},
+              "icon": "list-ordered",
+              "title": "Footnote list"
+            }
+          },
+          {
+            "id": "e87e99cc03cf72ef",
+            "type": "leaf",
+            "state": {
+              "type": "gemini-agent-view",
+              "state": {},
+              "icon": "sparkles",
+              "title": "Agent Mode"
+            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
@@ -203,6 +223,12 @@
   },
   "active": "309957423832e8fe",
   "lastOpenFiles": [
+    "0-INBOX/སྒོམ་རིམ་དང་པོའི་འགྲེལ་པ་ཞི་ལྷག་གསལ་བར་བྱེད་པའི་རྒྱན།/སྒོམ་རིམ་དང་པོའི་འགྲེལ་པ་ཞི་ལྷག་གསལ་བར་བྱེད་པའི་རྒྱན། TOC Tree.md",
+    "0-INBOX/སྒོམ་རིམ་དང་པོའི་འགྲེལ་པ་ཞི་ལྷག་གསལ་བར་བྱེད་པའི་རྒྱན།/སྒོམ་རིམ་དང་པོའི་འགྲེལ་པ་ཞི་ལྷག་གསལ་བར་བྱེད་པའི་རྒྱན།-transcluded.md",
+    "1-SOURCES/Text/སྒོམ་རིམ་ཐ་མ།.md",
+    "1-SOURCES/Text/སྒོམ་རིམ་བར་པ།.md",
+    "1-SOURCES/Text/སྒོམ་རིམ་དང་པོ།.md",
+    "0-INBOX/སྒོམ་རིམ་ཐ་མའི་འགྲེལ་པ་ལྷའི་རྔ་སྒྲ།/སྒོམ་རིམ་ཐ་མའི་འགྲེལ་པ་ལྷའི་རྔ་སྒྲ།-transcluded.md",
     "0-INBOX/སྒོམ་རིམ་ཐ་མའི་འགྲེལ་པ་ལྷའི་རྔ་སྒྲ།/སྒོམ་རིམ་ཐ་མའི་འགྲེལ་པ་ལྷའི་རྔ་སྒྲ། TOC Tree.md",
     "0-INBOX/སྒོམ་རིམ་ཐ་མའི་འགྲེལ་པ་ལྷའི་རྔ་སྒྲ།/སྒོམ་རིམ་ཐ་མའི་འགྲེལ་པ་ལྷའི་རྔ་སྒྲ། transclusion notes.md",
     "0-INBOX/སྒོམ་རིམ་ཐ་མའི་འགྲེལ་པ་ལྷའི་རྔ་སྒྲ།/སྒོམ་རིམ་ཐ་མའི་འགྲེལ་པ་ལྷའི་རྔ་སྒྲ། transclusion notes.md.tmp.9140.008cd9b37a4f",
@@ -215,14 +241,12 @@
     "0-INBOX/temp/TX-gomrim/verify.pl",
     "0-INBOX/temp/TX-gomrim/report1.txt",
     "0-INBOX/སྒོམ་རིམ་དང་པོའི་འགྲེལ་པ་ཞི་ལྷག་གསལ་བར་བྱེད་པའི་རྒྱན།/སྒོམ་རིམ་དང་པོ། དུམ་བུ།.md",
-    "0-INBOX/སྒོམ་རིམ་དང་པོའི་འགྲེལ་པ་ཞི་ལྷག་གསལ་བར་བྱེད་པའི་རྒྱན།/སྒོམ་རིམ་དང་པོའི་འགྲེལ་པ་ཞི་ལྷག་གསལ་བར་བྱེད་པའི་རྒྱན།-transcluded.md",
     "0-INBOX/temp/TX-gomrim/GOf8vWZP",
     "0-INBOX/temp/TX-gomrim/u1p1.tsv",
     "0-INBOX/temp/TX-gomrim/report2.txt",
     "0-INBOX/སྒོམ་རིམ་བར་པའི་འགྲེལ་པ་གནད་ཀྱི་ཟླ་ཟེར།/སྒོམ་རིམ་བར་པ། དུམ་བུ།.md",
     "0-INBOX/སྒོམ་རིམ་བར་པའི་འགྲེལ་པ་གནད་ཀྱི་ཟླ་ཟེར།/སྒོམ་རིམ་བར་པའི་འགྲེལ་པ་གནད་ཀྱི་ཟླ་ཟེར།-transcluded.md",
     "0-INBOX/སྒོམ་རིམ་ཐ་མའི་འགྲེལ་པ་ལྷའི་རྔ་སྒྲ།/སྒོམ་རིམ་ཐ་མ། དུམ་བུ།.md",
-    "0-INBOX/སྒོམ་རིམ་ཐ་མའི་འགྲེལ་པ་ལྷའི་རྔ་སྒྲ།/སྒོམ་རིམ་ཐ་མའི་འགྲེལ་པ་ལྷའི་རྔ་སྒྲ།-transcluded.md",
     "0-INBOX/temp/TX-gomrim/BRIEF.md",
     "0-INBOX/temp/TX-gomrim/c3.md",
     "0-INBOX/temp/TX-gomrim/c2.md",
@@ -230,14 +254,10 @@
     "0-INBOX/temp/TX-gomrim/r3.md",
     "0-INBOX/temp/TX-gomrim/r2.md",
     "0-INBOX/temp/TX-gomrim/r1.md",
-    "1-SOURCES/Text/སྒོམ་རིམ་བར་པ།.md",
     "0-INBOX/སྒོམ་རིམ་ཐ་མའི་འགྲེལ་པ་ལྷའི་རྔ་སྒྲ།/སྒོམ་རིམ་ཐ་མའི་འགྲེལ་པ་ལྷའི་རྔ་སྒྲ། TOC notes.md",
     "0-INBOX/སྒོམ་རིམ་བར་པའི་འགྲེལ་པ་གནད་ཀྱི་ཟླ་ཟེར།/སྒོམ་རིམ་བར་པའི་འགྲེལ་པ་གནད་ཀྱི་ཟླ་ཟེར། TOC notes.md",
     "0-INBOX/སྒོམ་རིམ་དང་པོའི་འགྲེལ་པ་ཞི་ལྷག་གསལ་བར་བྱེད་པའི་རྒྱན།/སྒོམ་རིམ་དང་པོའི་འགྲེལ་པ་ཞི་ལྷག་གསལ་བར་བྱེད་པའི་རྒྱན། TOC notes.md",
     "0-INBOX/སྒོམ་རིམ་བར་པའི་འགྲེལ་པ་གནད་ཀྱི་ཟླ་ཟེར།/སྒོམ་རིམ་བར་པའི་འགྲེལ་པ་གནད་ཀྱི་ཟླ་ཟེར། TOC Tree.md",
-    "0-INBOX/སྒོམ་རིམ་དང་པོའི་འགྲེལ་པ་ཞི་ལྷག་གསལ་བར་བྱེད་པའི་རྒྱན།/སྒོམ་རིམ་དང་པོའི་འགྲེལ་པ་ཞི་ལྷག་གསལ་བར་བྱེད་པའི་རྒྱན། TOC Tree.md",
-    "0-INBOX/temp/TOC-gomrim/c3.md",
-    "0-INBOX/temp/TOC-gomrim/c2.md",
-    "0-INBOX/temp/TOC-gomrim/c1.md"
+    "0-INBOX/temp/TOC-gomrim/c3.md"
   ]
 }
